@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product</title>
+    <style>
+.products {
+  padding: 60px 20px;
+  text-align: center;
+  background: #faf7f0;
+}
+
+.products h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Ganti sini supaya gambar tidak kepotong */
+.product-card img {
+  width: 100%;
+  height: auto;        /* tinggi otomatis */
+  max-height: 180px;   /* batas maksimal */
+  object-fit: contain;  /* menampilkan seluruh gambar */
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.product-card h3 {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.product-card p {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #555;
+}
+
+.rating {
+  color: gold;
+  font-size: 1.1rem;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: flex-end;
+  max-width: 1000px;
+  margin: 0 auto 25px auto;
+  position: relative;
+}
+
+.search-bar input {
+  padding: 8px 12px 8px 35px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  width: 250px;
+}
+
+.search-bar input:focus {
+  outline: 2px solid gold;
+}
+
+.search-icon {
+  position: absolute;
+  left: calc(100% - 240px);
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  color: #666;
+  pointer-events: none;
+}
+
+
+.search-bar input {
+  padding: 8px 12px 8px 35px; /* ruang untuk icon di kiri */
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  width: 250px;
+}
+
+.search-bar input:focus {
+  outline: 2px solid gold;
+}
+
+.search-icon {
+  position: absolute;
+  left: calc(100% - 240px); /* posisikan di dalam input */
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  color: #666;
+  pointer-events: none;
+}
+
+    </style>
+</head>
+<body>
+      <section id="product.html" class="products fade-up">
+    <h2>Featured product</h2>
+
+      <!-- 🔍 Search Bar -->
+    <div class="search-bar">
+      <span class="search-icon"></span>
+      <input type="text" id="searchInput" placeholder="Search parfum...">
+    </div>
+
+    <div class="product-list">
+      <div class="product-card" data-name="Mandalika No.1" data-price="250000">
+        <img src="assets/mandalika.jpeg" alt="Mandalika No.1">
+        <h3>Mandalika No.1</h3>
+        <p>Rp 250.000</p>
+        <div class="rating">★★★★★</div>
+      </div>
+      <div class="product-card" data-name="Mandalika Yes I'am" data-price="300000">
+        <img src="assets/mandalika yes i am.png" alt="Parfum B">
+        <h3>Mandalika Yes I'am</h3>
+        <p>Rp 300.000</p>
+        <div class="rating">★★★★☆</div>
+      </div>
+      <div class="product-card" data-name="Hypnotized" data-price="275000">
+        <img src="assets/Hypnotized Mandalika.png" alt="Parfum C">
+        <h3>Hypnotized</h3>
+        <p>Rp 275.000</p>
+        <div class="rating">★★★☆☆</div>
+      </div>
+      <div class="product-card" data-name="Mandalika Only-The-Brave" data-price="320000">
+        <img src="assets/Mandalika Only-The-Brave.png" alt="Parfum D">
+        <h3>Mandalika Only-The-Brave</h3>
+        <p>Rp 320.000</p>
+        <div class="rating">★★★★★</div>
+      </div>
+      <div class="product-card" data-name="Mandalika Day" data-price="280000">
+        <img src="assets/mandalika day.png" alt="Parfum E">
+        <h3>Mandalika Day</h3>
+        <p>Rp 280.000</p>
+        <div class="rating">★★★★☆</div>
+      </div>
+      <div class="product-card" data-name="Mandalika 24-Hours" data-price="350000">
+        <img src="assets/mandalika 24hours.png" alt="Parfum F">
+        <h3>Mandalika 24-Hours</h3>
+        <p>Rp 350.000</p>
+        <div class="rating">★★★☆☆</div>
+      </div>
+    </div>
+  </section>
+    <script src="script.js"></script>
+</body>
+</html>
